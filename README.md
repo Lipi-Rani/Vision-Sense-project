@@ -1,2 +1,4 @@
 # Vision-Sense-project
-Git.Repository(1)->  Author - Lipi Rani
+Git.Repository(1)
+<br>
+Author - Lipi Rani
